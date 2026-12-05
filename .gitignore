@@ -1,0 +1,14 @@
+
+node_modules/
+
+.idea/
+.vscode/
+
+user.js
+
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+screenshots/

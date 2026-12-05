@@ -1,0 +1,15 @@
+{
+  "name": "jsaqa-homework-playwright",
+  "version": "1.0.0",
+  "description": "Playwright tests for Netology",
+  "license": "ISC",
+  "author": "Ruslan Somov",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
